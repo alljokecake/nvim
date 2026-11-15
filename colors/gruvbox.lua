@@ -19,7 +19,7 @@ local p = {
   gray = "#928374",
 
   -- Background
-  bg0 = "#282828",
+  bg0 = "#242424",
   bg1 = "#3c3836",
   bg2 = "#504945",
   bg3 = "#665c54",
@@ -32,15 +32,16 @@ local p = {
   blue = "#83a598",
   purple = "#d3869b",
   aqua = "#8ec07c",
-  orange = "#fe8019",
+  -- orange = "#fe8019",
+  orange = "#d4823f",
 
   -- UI
   cursor_column = "#302f2e",
-  color_column = "#2e2d2c",
+  color_column = "#272727",
   status_nc = "#363636",
 
   -- Selection
-  visual = "#8f3f71",
+  visual = "olivedrab",
   visual_nos = "#4c63ad",
 
   -- Special
@@ -103,7 +104,7 @@ hi("ColorColumn", {
 })
 
 hi("CursorLineNr", {
-  fg = "#d79921",
+  fg = p.yellow,
   bg = p.bg1,
 })
 
@@ -120,7 +121,7 @@ hi("Special", {
 })
 
 hi("Visual", {
-  fg = "white",
+  fg = p.special,
   bg = p.visual,
 })
 
@@ -145,13 +146,13 @@ hi("Underlined", {
 })
 
 hi("StatusLine", {
-  fg = p.bg2,
-  bg = p.fg0,
+  fg = p.fg0,
+  bg = p.bg2,
 })
 
 hi("StatusLineNC", {
   fg = p.gray,
-  bg = p.status_nc,
+  bg = p.bg1,
 })
 
 hi("VertSplit", {
@@ -170,7 +171,7 @@ hi("WildMenu", {
 })
 
 hi("MatchParen", {
-  fg = p.yellow,
+  fg = "#f71ee2",
   bold = true,
 })
 
@@ -179,7 +180,7 @@ hi("Directory", {
 })
 
 hi("Title", {
-  fg = p.aqua,
+  fg = p.yellow,
 })
 
 hi("ErrorMsg", {
@@ -254,11 +255,11 @@ end
 link("Operator", "Normal")
 
 hi("Identifier", {
-  fg = p.blue,
+  fg = p.orange,
 })
 
 hi("Function", {
-  fg = p.green,
+  fg = p.blue,
 })
 
 for _, group in ipairs {
