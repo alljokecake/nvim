@@ -150,7 +150,7 @@ hi("StorageClass", { fg = p.purple })
 hi("Structure", { fg = p.yellow })
 hi("Typedef", { fg = p.yellow })
 
-link("QuickFixLine", "TelescopeSelection")
+hi("QuickFixLine", { bg = p.diagnostic_info_bg })
 
 -- Popup menu
 hi("Pmenu", { fg = p.fg1, bg = p.bg1 })
