@@ -36,7 +36,7 @@ local p = {
 
   -- UI
   cursor_column = "#2c313a",
-  color_column = "#2b3038",
+  color_column = "#292d35",
   status_nc = "#2c313a",
 
   -- Selection
@@ -338,6 +338,12 @@ hi("@tag.delimiter", { fg = p.fg3 })
 
 -- Markdown
 hi("@markup.heading", { fg = p.red, bold = true })
+hi("@markup.heading.1.markdown", { fg = p.yellow, bold = true })
+hi("@markup.heading.2.markdown", { fg = p.purple, bold = true })
+hi("@markup.heading.3.markdown", { fg = p.blue, bold = true })
+hi("@markup.heading.4.markdown", { fg = p.green, bold = true })
+hi("@markup.heading.5.markdown", { fg = p.red, bold = true })
+hi("@markup.heading.6.markdown", { fg = p.orange, bold = true })
 hi("@markup.strong", { bold = true })
 hi("@markup.italic", { italic = false })
 hi("@markup.strikethrough", { strikethrough = true })
@@ -346,7 +352,7 @@ hi("@markup.quote", { fg = p.gray, italic = false })
 hi("@markup.link", { fg = p.blue })
 hi("@markup.link.label", { fg = p.purple })
 hi("@markup.link.url", { fg = p.blue, underline = true })
-hi("@markup.list", { fg = p.red })
+hi("@markup.list", { fg = p.blue })
 
 -- LSP semantic tokens
 link("@lsp.type.namespace", "@module")
