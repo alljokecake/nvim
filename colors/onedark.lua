@@ -352,7 +352,14 @@ hi("@markup.quote", { fg = p.gray, italic = false })
 hi("@markup.link", { fg = p.blue })
 hi("@markup.link.label", { fg = p.purple })
 hi("@markup.link.url", { fg = p.blue, underline = true })
+
 hi("@markup.list", { fg = p.blue })
+hi("@markup.list.level1.markdown", { fg = p.blue })
+hi("@markup.list.level2.markdown", { fg = p.orange })
+hi("@markup.list.level3.markdown", { fg = p.green })
+hi("@markup.list.level4.markdown", { fg = p.purple })
+hi("@markup.list.level5.markdown", { fg = p.red })
+hi("@markup.list.level6.markdown", { fg = p.aqua })
 
 -- LSP semantic tokens
 link("@lsp.type.namespace", "@module")
